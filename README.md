@@ -20,6 +20,7 @@ can be migrated into this one later. The registry namespace here is
 | App | Image | Upstream |
 | --- | --- | --- |
 | `skylight-mcp` | `ghcr.io/jtcressy-home/skylight-mcp` | `chrischall/skylight-mcp` @ `5f22579` (v1.4.7) |
+| `bluepopcorn-mcp` | `ghcr.io/jtcressy-home/bluepopcorn-mcp` | `Averyy/bluepopcorn` @ `73b442a` |
 
 ## Repository Pattern
 
