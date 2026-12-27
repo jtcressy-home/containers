@@ -26,7 +26,7 @@ variable "NODE_IMAGE" {
 
 variable "PROXY_IMAGE" {
   // renovate: datasource=docker depName=ghcr.io/sparfenyuk/mcp-proxy
-  default = "ghcr.io/sparfenyuk/mcp-proxy:v0.13.3@sha256:93fd47638ea9b5b017cf826f2c7ea4f3ce9d15e7984970de25a9b0aebef66189"
+  default = "ghcr.io/sparfenyuk/mcp-proxy:v0.15.4@sha256:80e7d1c54519a1d3e2da2c14a3917869c6b97230207ea9a32fd8bbb5cfa5fe64"
 }
 
 group "default" {
